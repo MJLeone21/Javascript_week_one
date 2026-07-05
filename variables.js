@@ -1,0 +1,9 @@
+let name="Leone";
+let age="21yrs";
+let laborCost=20000;
+let customerName="Angel";
+let oilPrice=79000;
+let technicianName="Romeo";
+let carNumberPlate="UA 1237D";
+const GRAVITY=9.81;
+const ADMIN_USERNAME="ADMIN"
